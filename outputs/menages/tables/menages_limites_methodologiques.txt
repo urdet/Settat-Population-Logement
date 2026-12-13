@@ -1,0 +1,6 @@
+Chiffres tirés du classeur fourni ; vérification PDF HCP signalée comme incomplète.
+2004, 2014, 2024 : observations espacées ; pas de série annuelle ni d'inférence causale.
+Les agrégats Province, Urbain et Rural ne sont pas trois territoires à additionner.
+Le périmètre des unités territoriales doit être vérifié avant comparaisons spatiales.
+Données territoriales de ménages disponibles uniquement en 2024.
+Les tailles moyennes temporelles sont reprises des indicateurs sources ; la dispersion territoriale utilise un ratio approché population/ménages.

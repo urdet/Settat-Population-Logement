@@ -1,0 +1,50 @@
+﻿id_unite_technique,nom_source,classe_unite,annee,population,menages,statut_perimetre
+SET_001,Ben Ahmed,commune_urbaine,2024,33469,8161.0,comparabilite_historique_non_verifiee
+SET_002,El Borouj,commune_urbaine,2024,19438,4457.0,comparabilite_historique_non_verifiee
+SET_003,Loulad,commune_urbaine,2024,5772,1350.0,comparabilite_historique_non_verifiee
+SET_004,Oulad M'rah,commune_urbaine,2024,8027,1927.0,comparabilite_historique_non_verifiee
+SET_005,Settat,commune_urbaine,2024,171556,45185.0,comparabilite_historique_non_verifiee
+SET_006,Ain Dorbane-Lahlaf,commune_rurale,2024,9151,1765.0,comparabilite_historique_non_verifiee
+SET_007,Bouguargouh,commune_rurale,2024,9718,2017.0,comparabilite_historique_non_verifiee
+SET_008,Lakhzazra,commune_rurale,2024,7455,1629.0,comparabilite_historique_non_verifiee
+SET_009,M'garto,commune_rurale,2024,7508,1764.0,comparabilite_historique_non_verifiee
+SET_010,N'khila,commune_rurale,2024,12787,2653.0,comparabilite_historique_non_verifiee
+SET_011,Ouled M'hamed,commune_rurale,2024,9081,2091.0,comparabilite_historique_non_verifiee
+SET_012,Sidi Abdelkrim,commune_rurale,2024,13759,2839.0,comparabilite_historique_non_verifiee
+SET_013,Sidi Dahbi,commune_rurale,2024,8972,1996.0,comparabilite_historique_non_verifiee
+SET_014,Mniaa,commune_rurale,2024,11088,2281.0,comparabilite_historique_non_verifiee
+SET_015,Mrizigue,commune_rurale,2024,7926,1738.0,comparabilite_historique_non_verifiee
+SET_016,Oued Naanaa,commune_rurale,2024,7075,1506.0,comparabilite_historique_non_verifiee
+SET_017,Oulad Chbana,commune_rurale,2024,9513,1964.0,comparabilite_historique_non_verifiee
+SET_018,Oulad Fares,commune_rurale,2024,12096,2537.0,comparabilite_historique_non_verifiee
+SET_019,Ras El Ain Chaouia,commune_rurale,2024,10683,2302.0,comparabilite_historique_non_verifiee
+SET_020,Sgamna,commune_rurale,2024,9427,1916.0,comparabilite_historique_non_verifiee
+SET_021,Sidi Hajjaj,commune_rurale,2024,22360,4566.0,comparabilite_historique_non_verifiee
+SET_022,Ain Blal,commune_rurale,2024,3992,886.0,comparabilite_historique_non_verifiee
+SET_023,Bni Khloug,commune_rurale,2024,12092,2646.0,comparabilite_historique_non_verifiee
+SET_024,Dar Chaffai,commune_rurale,2024,17411,3639.0,comparabilite_historique_non_verifiee
+SET_025,Laqraqra,commune_rurale,2024,10493,2073.0,comparabilite_historique_non_verifiee
+SET_026,Meskoura,commune_rurale,2024,6159,1186.0,comparabilite_historique_non_verifiee
+SET_027,Oulad Amer,commune_rurale,2024,5871,1104.0,comparabilite_historique_non_verifiee
+SET_028,Oulad Bouali Nouaja,commune_rurale,2024,5393,1160.0,comparabilite_historique_non_verifiee
+SET_029,Oulad Fares El Halla,commune_rurale,2024,2521,572.0,comparabilite_historique_non_verifiee
+SET_030,Oulad Freiha,commune_rurale,2024,11410,2313.0,comparabilite_historique_non_verifiee
+SET_031,Sidi Ahmed El Khadir,commune_rurale,2024,9731,1773.0,comparabilite_historique_non_verifiee
+SET_032,Sidi Boumehdi,commune_rurale,2024,4150,837.0,comparabilite_historique_non_verifiee
+SET_033,Gdana,commune_rurale,2024,8462,1906.0,comparabilite_historique_non_verifiee
+SET_034,Khemisset Chaouia,commune_rurale,2024,5104,1182.0,comparabilite_historique_non_verifiee
+SET_035,Lahouaza,commune_rurale,2024,7018,1515.0,comparabilite_historique_non_verifiee
+SET_036,Mzamza Janoubia,commune_rurale,2024,22419,4360.0,comparabilite_historique_non_verifiee
+SET_037,Mzoura,commune_rurale,2024,8426,2090.0,comparabilite_historique_non_verifiee
+SET_038,Oulad Said,commune_rurale,2024,6396,1468.0,comparabilite_historique_non_verifiee
+SET_039,Sidi El Aidi,commune_rurale,2024,14165,3062.0,comparabilite_historique_non_verifiee
+SET_040,Bni Yagrine,commune_rurale,2024,13099,2361.0,comparabilite_historique_non_verifiee
+SET_041,Guisser,commune_rurale,2024,9272,2114.0,comparabilite_historique_non_verifiee
+SET_042,Machraa Ben Abbou,commune_rurale,2024,9331,2106.0,comparabilite_historique_non_verifiee
+SET_043,Oulad Sghir,commune_rurale,2024,13153,2748.0,comparabilite_historique_non_verifiee
+SET_044,Rima,commune_rurale,2024,8203,1827.0,comparabilite_historique_non_verifiee
+SET_045,Sidi Mohammed Ben Rahal,commune_rurale,2024,10511,2223.0,comparabilite_historique_non_verifiee
+SET_046,Toualet,commune_rurale,2024,11822,2317.0,comparabilite_historique_non_verifiee
+SET_047,Ras El Ain Chaouia (centre),centre_urbain,2024,3561,832.0,comparabilite_historique_non_verifiee
+SET_048,Guisser (centre),centre_urbain,2024,2917,721.0,comparabilite_historique_non_verifiee
+SET_049,Oulad Said (centre),centre_urbain,2024,2349,559.0,comparabilite_historique_non_verifiee
