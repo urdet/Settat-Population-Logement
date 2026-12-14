@@ -1,0 +1,38 @@
+{
+  "workbook": "Settat_Dataset_Analyse_Fiable_2004_2024.xlsx",
+  "controls": [
+    "outputs/logement/tables/logement_services.csv",
+    "outputs/menages/tables/menages_dataset_analyse.csv",
+    "outputs/synthese/tables/synthese_province.csv",
+    "outputs/synthese/tables/synthese_ages.csv",
+    "outputs/structure_population/tables/structure_pyramides_ages_2004_2014.csv",
+    "outputs/structure_population/tables/structure_couverture_age_2004_2014.csv",
+    "outputs/synthese/tables/synthese_variations.csv"
+  ],
+  "metrics": [
+    "Population légale",
+    "Nombre de ménages",
+    "Taille moyenne des ménages",
+    "Électricité",
+    "Eau potable courante",
+    "Réseau public",
+    "Fosse septique"
+  ],
+  "warnings": [
+    "POP_2004",
+    "AGE_TOTAL_2004",
+    "AGE_TOTAL_2014",
+    "AGE_2014_NON_DECLARE",
+    "AGE_2024_GRANULARITE",
+    "CENTRES_URBAINS",
+    "CODE_HCP",
+    "SOURCES"
+  ],
+  "counts": {
+    "series": 9,
+    "ages": 6,
+    "pyramid": 32,
+    "places": 147,
+    "sources": 3
+  }
+}

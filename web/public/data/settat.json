@@ -1,0 +1,1877 @@
+{
+  "series": [
+    {
+      "year": 2004,
+      "area": "Province",
+      "values": [
+        595165.0,
+        99344.0,
+        6.0,
+        53.4,
+        32.5,
+        31.7,
+        34.0
+      ],
+      "links": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codes": [
+        "IND_0001",
+        "IND_0004",
+        "IND_0007",
+        "IND_0046",
+        "IND_0043",
+        "IND_0257",
+        "IND_0260"
+      ]
+    },
+    {
+      "year": 2004,
+      "area": "Rural",
+      "values": [
+        410961.0,
+        62033.0,
+        6.6,
+        31.3,
+        2.5,
+        0.6,
+        49.3
+      ],
+      "links": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codes": [
+        "IND_0003",
+        "IND_0006",
+        "IND_0009",
+        "IND_0048",
+        "IND_0045",
+        "IND_0259",
+        "IND_0262"
+      ]
+    },
+    {
+      "year": 2004,
+      "area": "Urbain",
+      "values": [
+        184204.0,
+        37311.0,
+        4.9,
+        90.2,
+        82.3,
+        83.3,
+        8.6
+      ],
+      "links": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codes": [
+        "IND_0002",
+        "IND_0005",
+        "IND_0008",
+        "IND_0047",
+        "IND_0044",
+        "IND_0258",
+        "IND_0261"
+      ]
+    },
+    {
+      "year": 2014,
+      "area": "Province",
+      "values": [
+        634184.0,
+        119283.0,
+        5.3,
+        93.4,
+        39.1,
+        36.9,
+        34.3
+      ],
+      "links": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "codes": [
+        "IND_0011",
+        "IND_0014",
+        "IND_0017",
+        "IND_0064",
+        "IND_0061",
+        "IND_0269",
+        "IND_0272"
+      ]
+    },
+    {
+      "year": 2014,
+      "area": "Rural",
+      "values": [
+        416550.0,
+        70781.0,
+        5.9,
+        92.1,
+        4.2,
+        1.2,
+        51.4
+      ],
+      "links": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "codes": [
+        "IND_0013",
+        "IND_0016",
+        "IND_0019",
+        "IND_0066",
+        "IND_0063",
+        "IND_0271",
+        "IND_0274"
+      ]
+    },
+    {
+      "year": 2014,
+      "area": "Urbain",
+      "values": [
+        217634.0,
+        48502.0,
+        4.5,
+        95.4,
+        90.0,
+        88.9,
+        9.3
+      ],
+      "links": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "codes": [
+        "IND_0012",
+        "IND_0015",
+        "IND_0018",
+        "IND_0065",
+        "IND_0062",
+        "IND_0270",
+        "IND_0273"
+      ]
+    },
+    {
+      "year": 2024,
+      "area": "Province",
+      "values": [
+        652292.0,
+        148224.0,
+        4.4,
+        98.0,
+        55.7,
+        41.5,
+        28.2
+      ],
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "codes": [
+        "IND_0021",
+        "IND_0024",
+        "IND_0027",
+        "IND_0070",
+        "IND_0067",
+        "IND_0073",
+        "IND_0076"
+      ]
+    },
+    {
+      "year": 2024,
+      "area": "Rural",
+      "values": [
+        405203.0,
+        85032.0,
+        4.8,
+        97.1,
+        25.7,
+        2.3,
+        46.4
+      ],
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "codes": [
+        "IND_0023",
+        "IND_0026",
+        "IND_0029",
+        "IND_0072",
+        "IND_0069",
+        "IND_0075",
+        "IND_0078"
+      ]
+    },
+    {
+      "year": 2024,
+      "area": "Urbain",
+      "values": [
+        247089.0,
+        63192.0,
+        3.9,
+        99.2,
+        96.2,
+        94.3,
+        3.6
+      ],
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "codes": [
+        "IND_0022",
+        "IND_0025",
+        "IND_0028",
+        "IND_0071",
+        "IND_0068",
+        "IND_0074",
+        "IND_0077"
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "year": 2024,
+      "group": "0-14",
+      "share": 28.3,
+      "link": 1
+    },
+    {
+      "year": 2024,
+      "group": "15-59",
+      "share": 57.6,
+      "link": 1
+    },
+    {
+      "year": 2024,
+      "group": "60+",
+      "share": 14.1,
+      "link": 1
+    },
+    {
+      "year": 2014,
+      "group": "0-14",
+      "share": 30.3,
+      "link": 1
+    },
+    {
+      "year": 2014,
+      "group": "15-59",
+      "share": 59.8,
+      "link": 1
+    },
+    {
+      "year": 2014,
+      "group": "60+",
+      "share": 9.9,
+      "link": 1
+    }
+  ],
+  "pyramid": [
+    {
+      "year": 2004,
+      "group": "75+",
+      "male": 6500,
+      "female": 7798,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "70-74",
+      "male": 4986,
+      "female": 6281,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "65-69",
+      "male": 5159,
+      "female": 5378,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "60-64",
+      "male": 7156,
+      "female": 8259,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "55-59",
+      "male": 7215,
+      "female": 7367,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "50-54",
+      "male": 11467,
+      "female": 11775,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "45-49",
+      "male": 13294,
+      "female": 13013,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "40-44",
+      "male": 16300,
+      "female": 17235,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "35-39",
+      "male": 16284,
+      "female": 17251,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "30-34",
+      "male": 20472,
+      "female": 20990,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "25-29",
+      "male": 24755,
+      "female": 24933,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "20-24",
+      "male": 28783,
+      "female": 29304,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "15-19",
+      "male": 32259,
+      "female": 31010,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "10-14",
+      "male": 34506,
+      "female": 32507,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "5-9",
+      "male": 33832,
+      "female": 31965,
+      "total": 589840
+    },
+    {
+      "year": 2004,
+      "group": "0-4",
+      "male": 31653,
+      "female": 30153,
+      "total": 589840
+    },
+    {
+      "year": 2014,
+      "group": "75+",
+      "male": 8100,
+      "female": 9599,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "70-74",
+      "male": 5457,
+      "female": 6485,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "65-69",
+      "male": 5912,
+      "female": 5937,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "60-64",
+      "male": 10438,
+      "female": 10552,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "55-59",
+      "male": 12371,
+      "female": 11425,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "50-54",
+      "male": 15574,
+      "female": 15540,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "45-49",
+      "male": 15718,
+      "female": 15413,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "40-44",
+      "male": 19410,
+      "female": 18956,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "35-39",
+      "male": 21994,
+      "female": 21637,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "30-34",
+      "male": 23628,
+      "female": 23835,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "25-29",
+      "male": 24783,
+      "female": 24202,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "20-24",
+      "male": 28250,
+      "female": 27025,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "15-19",
+      "male": 29783,
+      "female": 28375,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "10-14",
+      "male": 30999,
+      "female": 29391,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "5-9",
+      "male": 31015,
+      "female": 29452,
+      "total": 631724
+    },
+    {
+      "year": 2014,
+      "group": "0-4",
+      "male": 36013,
+      "female": 34455,
+      "total": 631724
+    }
+  ],
+  "places": [
+    {
+      "code": "SET_001",
+      "name": "Ben Ahmed",
+      "kind": "commune_urbaine",
+      "year": 2004,
+      "population": 28492,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_001",
+      "name": "Ben Ahmed",
+      "kind": "commune_urbaine",
+      "year": 2014,
+      "population": 33105,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_001",
+      "name": "Ben Ahmed",
+      "kind": "commune_urbaine",
+      "year": 2024,
+      "population": 33469,
+      "households": 8161,
+      "link": 1
+    },
+    {
+      "code": "SET_002",
+      "name": "El Borouj",
+      "kind": "commune_urbaine",
+      "year": 2004,
+      "population": 16222,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_002",
+      "name": "El Borouj",
+      "kind": "commune_urbaine",
+      "year": 2014,
+      "population": 19235,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_002",
+      "name": "El Borouj",
+      "kind": "commune_urbaine",
+      "year": 2024,
+      "population": 19438,
+      "households": 4457,
+      "link": 1
+    },
+    {
+      "code": "SET_003",
+      "name": "Loulad",
+      "kind": "commune_urbaine",
+      "year": 2004,
+      "population": 5025,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_003",
+      "name": "Loulad",
+      "kind": "commune_urbaine",
+      "year": 2014,
+      "population": 6057,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_003",
+      "name": "Loulad",
+      "kind": "commune_urbaine",
+      "year": 2024,
+      "population": 5772,
+      "households": 1350,
+      "link": 1
+    },
+    {
+      "code": "SET_004",
+      "name": "Oulad M'rah",
+      "kind": "commune_urbaine",
+      "year": 2004,
+      "population": 9166,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_004",
+      "name": "Oulad M'rah",
+      "kind": "commune_urbaine",
+      "year": 2014,
+      "population": 8697,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_004",
+      "name": "Oulad M'rah",
+      "kind": "commune_urbaine",
+      "year": 2024,
+      "population": 8027,
+      "households": 1927,
+      "link": 1
+    },
+    {
+      "code": "SET_005",
+      "name": "Settat",
+      "kind": "commune_urbaine",
+      "year": 2004,
+      "population": 117375,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_005",
+      "name": "Settat",
+      "kind": "commune_urbaine",
+      "year": 2014,
+      "population": 142250,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_005",
+      "name": "Settat",
+      "kind": "commune_urbaine",
+      "year": 2024,
+      "population": 171556,
+      "households": 45185,
+      "link": 1
+    },
+    {
+      "code": "SET_006",
+      "name": "Ain Dorbane-Lahlaf",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8038,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_006",
+      "name": "Ain Dorbane-Lahlaf",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8120,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_006",
+      "name": "Ain Dorbane-Lahlaf",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9151,
+      "households": 1765,
+      "link": 1
+    },
+    {
+      "code": "SET_007",
+      "name": "Bouguargouh",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 9385,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_007",
+      "name": "Bouguargouh",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 9539,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_007",
+      "name": "Bouguargouh",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9718,
+      "households": 2017,
+      "link": 1
+    },
+    {
+      "code": "SET_008",
+      "name": "Lakhzazra",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8673,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_008",
+      "name": "Lakhzazra",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8582,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_008",
+      "name": "Lakhzazra",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 7455,
+      "households": 1629,
+      "link": 1
+    },
+    {
+      "code": "SET_009",
+      "name": "M'garto",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8827,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_009",
+      "name": "M'garto",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8514,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_009",
+      "name": "M'garto",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 7508,
+      "households": 1764,
+      "link": 1
+    },
+    {
+      "code": "SET_010",
+      "name": "N'khila",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 11503,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_010",
+      "name": "N'khila",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 12306,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_010",
+      "name": "N'khila",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 12787,
+      "households": 2653,
+      "link": 1
+    },
+    {
+      "code": "SET_011",
+      "name": "Ouled M'hamed",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 10844,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_011",
+      "name": "Ouled M'hamed",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 10187,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_011",
+      "name": "Ouled M'hamed",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9081,
+      "households": 2091,
+      "link": 1
+    },
+    {
+      "code": "SET_012",
+      "name": "Sidi Abdelkrim",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 13910,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_012",
+      "name": "Sidi Abdelkrim",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 14037,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_012",
+      "name": "Sidi Abdelkrim",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 13759,
+      "households": 2839,
+      "link": 1
+    },
+    {
+      "code": "SET_013",
+      "name": "Sidi Dahbi",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8303,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_013",
+      "name": "Sidi Dahbi",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8703,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_013",
+      "name": "Sidi Dahbi",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 8972,
+      "households": 1996,
+      "link": 1
+    },
+    {
+      "code": "SET_014",
+      "name": "Mniaa",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 11249,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_014",
+      "name": "Mniaa",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 11789,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_014",
+      "name": "Mniaa",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 11088,
+      "households": 2281,
+      "link": 1
+    },
+    {
+      "code": "SET_015",
+      "name": "Mrizigue",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8876,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_015",
+      "name": "Mrizigue",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8376,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_015",
+      "name": "Mrizigue",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 7926,
+      "households": 1738,
+      "link": 1
+    },
+    {
+      "code": "SET_016",
+      "name": "Oued Naanaa",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 7126,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_016",
+      "name": "Oued Naanaa",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 6991,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_016",
+      "name": "Oued Naanaa",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 7075,
+      "households": 1506,
+      "link": 1
+    },
+    {
+      "code": "SET_017",
+      "name": "Oulad Chbana",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 7925,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_017",
+      "name": "Oulad Chbana",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8081,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_017",
+      "name": "Oulad Chbana",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9513,
+      "households": 1964,
+      "link": 1
+    },
+    {
+      "code": "SET_018",
+      "name": "Oulad Fares",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 11961,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_018",
+      "name": "Oulad Fares",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 12341,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_018",
+      "name": "Oulad Fares",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 12096,
+      "households": 2537,
+      "link": 1
+    },
+    {
+      "code": "SET_019",
+      "name": "Ras El Ain Chaouia",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 11969,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_019",
+      "name": "Ras El Ain Chaouia",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 11133,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_019",
+      "name": "Ras El Ain Chaouia",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 10683,
+      "households": 2302,
+      "link": 1
+    },
+    {
+      "code": "SET_020",
+      "name": "Sgamna",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 9747,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_020",
+      "name": "Sgamna",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 10245,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_020",
+      "name": "Sgamna",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9427,
+      "households": 1916,
+      "link": 1
+    },
+    {
+      "code": "SET_021",
+      "name": "Sidi Hajjaj",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 18687,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_021",
+      "name": "Sidi Hajjaj",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 20732,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_021",
+      "name": "Sidi Hajjaj",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 22360,
+      "households": 4566,
+      "link": 1
+    },
+    {
+      "code": "SET_022",
+      "name": "Ain Blal",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 5166,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_022",
+      "name": "Ain Blal",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 4699,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_022",
+      "name": "Ain Blal",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 3992,
+      "households": 886,
+      "link": 1
+    },
+    {
+      "code": "SET_023",
+      "name": "Bni Khloug",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 12722,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_023",
+      "name": "Bni Khloug",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 12930,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_023",
+      "name": "Bni Khloug",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 12092,
+      "households": 2646,
+      "link": 1
+    },
+    {
+      "code": "SET_024",
+      "name": "Dar Chaffai",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 16570,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_024",
+      "name": "Dar Chaffai",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 17454,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_024",
+      "name": "Dar Chaffai",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 17411,
+      "households": 3639,
+      "link": 1
+    },
+    {
+      "code": "SET_025",
+      "name": "Laqraqra",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 10262,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_025",
+      "name": "Laqraqra",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 11419,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_025",
+      "name": "Laqraqra",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 10493,
+      "households": 2073,
+      "link": 1
+    },
+    {
+      "code": "SET_026",
+      "name": "Meskoura",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 7482,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_026",
+      "name": "Meskoura",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 7180,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_026",
+      "name": "Meskoura",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 6159,
+      "households": 1186,
+      "link": 1
+    },
+    {
+      "code": "SET_027",
+      "name": "Oulad Amer",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 6241,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_027",
+      "name": "Oulad Amer",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 6673,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_027",
+      "name": "Oulad Amer",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 5871,
+      "households": 1104,
+      "link": 1
+    },
+    {
+      "code": "SET_028",
+      "name": "Oulad Bouali Nouaja",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 7402,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_028",
+      "name": "Oulad Bouali Nouaja",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 6507,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_028",
+      "name": "Oulad Bouali Nouaja",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 5393,
+      "households": 1160,
+      "link": 1
+    },
+    {
+      "code": "SET_029",
+      "name": "Oulad Fares El Halla",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 3609,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_029",
+      "name": "Oulad Fares El Halla",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 3021,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_029",
+      "name": "Oulad Fares El Halla",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 2521,
+      "households": 572,
+      "link": 1
+    },
+    {
+      "code": "SET_030",
+      "name": "Oulad Freiha",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 10844,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_030",
+      "name": "Oulad Freiha",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 11581,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_030",
+      "name": "Oulad Freiha",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 11410,
+      "households": 2313,
+      "link": 1
+    },
+    {
+      "code": "SET_031",
+      "name": "Sidi Ahmed El Khadir",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 9283,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_031",
+      "name": "Sidi Ahmed El Khadir",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 9687,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_031",
+      "name": "Sidi Ahmed El Khadir",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9731,
+      "households": 1773,
+      "link": 1
+    },
+    {
+      "code": "SET_032",
+      "name": "Sidi Boumehdi",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 4832,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_032",
+      "name": "Sidi Boumehdi",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 5081,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_032",
+      "name": "Sidi Boumehdi",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 4150,
+      "households": 837,
+      "link": 1
+    },
+    {
+      "code": "SET_033",
+      "name": "Gdana",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 9312,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_033",
+      "name": "Gdana",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 9084,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_033",
+      "name": "Gdana",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 8462,
+      "households": 1906,
+      "link": 1
+    },
+    {
+      "code": "SET_034",
+      "name": "Khemisset Chaouia",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 5722,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_034",
+      "name": "Khemisset Chaouia",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 5527,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_034",
+      "name": "Khemisset Chaouia",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 5104,
+      "households": 1182,
+      "link": 1
+    },
+    {
+      "code": "SET_035",
+      "name": "Lahouaza",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 7202,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_035",
+      "name": "Lahouaza",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 7394,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_035",
+      "name": "Lahouaza",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 7018,
+      "households": 1515,
+      "link": 1
+    },
+    {
+      "code": "SET_036",
+      "name": "Mzamza Janoubia",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 22121,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_036",
+      "name": "Mzamza Janoubia",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 20802,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_036",
+      "name": "Mzamza Janoubia",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 22419,
+      "households": 4360,
+      "link": 1
+    },
+    {
+      "code": "SET_037",
+      "name": "Mzoura",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 10194,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_037",
+      "name": "Mzoura",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 9525,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_037",
+      "name": "Mzoura",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 8426,
+      "households": 2090,
+      "link": 1
+    },
+    {
+      "code": "SET_038",
+      "name": "Oulad Said",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 7324,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_038",
+      "name": "Oulad Said",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 7066,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_038",
+      "name": "Oulad Said",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 6396,
+      "households": 1468,
+      "link": 1
+    },
+    {
+      "code": "SET_039",
+      "name": "Sidi El Aidi",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 12810,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_039",
+      "name": "Sidi El Aidi",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 13839,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_039",
+      "name": "Sidi El Aidi",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 14165,
+      "households": 3062,
+      "link": 1
+    },
+    {
+      "code": "SET_040",
+      "name": "Bni Yagrine",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 11957,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_040",
+      "name": "Bni Yagrine",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 13031,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_040",
+      "name": "Bni Yagrine",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 13099,
+      "households": 2361,
+      "link": 1
+    },
+    {
+      "code": "SET_041",
+      "name": "Guisser",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 9449,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_041",
+      "name": "Guisser",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 9818,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_041",
+      "name": "Guisser",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9272,
+      "households": 2114,
+      "link": 1
+    },
+    {
+      "code": "SET_042",
+      "name": "Machraa Ben Abbou",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8752,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_042",
+      "name": "Machraa Ben Abbou",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 9355,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_042",
+      "name": "Machraa Ben Abbou",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 9331,
+      "households": 2106,
+      "link": 1
+    },
+    {
+      "code": "SET_043",
+      "name": "Oulad Sghir",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 13944,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_043",
+      "name": "Oulad Sghir",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 13866,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_043",
+      "name": "Oulad Sghir",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 13153,
+      "households": 2748,
+      "link": 1
+    },
+    {
+      "code": "SET_044",
+      "name": "Rima",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 8510,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_044",
+      "name": "Rima",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 8949,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_044",
+      "name": "Rima",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 8203,
+      "households": 1827,
+      "link": 1
+    },
+    {
+      "code": "SET_045",
+      "name": "Sidi Mohammed Ben Rahal",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 10414,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_045",
+      "name": "Sidi Mohammed Ben Rahal",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 10410,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_045",
+      "name": "Sidi Mohammed Ben Rahal",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 10511,
+      "households": 2223,
+      "link": 1
+    },
+    {
+      "code": "SET_046",
+      "name": "Toualet",
+      "kind": "commune_rurale",
+      "year": 2004,
+      "population": 11815,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_046",
+      "name": "Toualet",
+      "kind": "commune_rurale",
+      "year": 2014,
+      "population": 11976,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_046",
+      "name": "Toualet",
+      "kind": "commune_rurale",
+      "year": 2024,
+      "population": 11822,
+      "households": 2317,
+      "link": 1
+    },
+    {
+      "code": "SET_047",
+      "name": "Ras El Ain Chaouia (centre)",
+      "kind": "centre_urbain",
+      "year": 2004,
+      "population": 3638,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_047",
+      "name": "Ras El Ain Chaouia (centre)",
+      "kind": "centre_urbain",
+      "year": 2014,
+      "population": 3614,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_047",
+      "name": "Ras El Ain Chaouia (centre)",
+      "kind": "centre_urbain",
+      "year": 2024,
+      "population": 3561,
+      "households": 832,
+      "link": 1
+    },
+    {
+      "code": "SET_048",
+      "name": "Guisser (centre)",
+      "kind": "centre_urbain",
+      "year": 2004,
+      "population": 1890,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_048",
+      "name": "Guisser (centre)",
+      "kind": "centre_urbain",
+      "year": 2014,
+      "population": 2471,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_048",
+      "name": "Guisser (centre)",
+      "kind": "centre_urbain",
+      "year": 2024,
+      "population": 2917,
+      "households": 721,
+      "link": 1
+    },
+    {
+      "code": "SET_049",
+      "name": "Oulad Said (centre)",
+      "kind": "centre_urbain",
+      "year": 2004,
+      "population": 2396,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_049",
+      "name": "Oulad Said (centre)",
+      "kind": "centre_urbain",
+      "year": 2014,
+      "population": 2205,
+      "households": null,
+      "link": 1
+    },
+    {
+      "code": "SET_049",
+      "name": "Oulad Said (centre)",
+      "kind": "centre_urbain",
+      "year": 2024,
+      "population": 2349,
+      "households": 559,
+      "link": 1
+    }
+  ],
+  "sources": [
+    "https://www.hcp.ma/reg-chaouia/docs/Publications/Serie_provinciale_Settat_%20RGPH_2014_finale.pdf",
+    "https://www.hcp.ma/reg-chaouia/docs/Publications/Note%20province%20Settat_RGPH%202024_Arabe.pdf",
+    "https://www.hcp.ma/reg-chaouia/docs/Publications/SERIE%20PROVINCIALE%20SETTAT.PDF"
+  ]
+}
