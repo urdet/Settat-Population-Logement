@@ -100,11 +100,11 @@ def export():
 
     places = []
     for row in book['Communes_Analyse_Sure'].iter_rows(min_row=2, values_only=True):
-        code, _, name, kind, _, year, population, households = row[:8]
+        code, _, name, kind, circle, year, population, households = row[:8]
         check(row[8] == 'detail_territorial' and population > 0 and year in YEARS and
               (households is None if year != 2024 else households > 0), row)
         places.append(dict(code=code, name=name, kind=kind, year=year, population=population,
-                           households=households, link=reference(row[11])))
+                           circle=circle, households=households, link=reference(row[11])))
     check(len(places) == len({(item['code'], item['year']) for item in places}) == 147, 'Unités')
     for year in YEARS:
         units = [row for row in places if row['year'] == year]

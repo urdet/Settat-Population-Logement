@@ -1,5 +1,6 @@
 """Fiche de soutenance consultable par double-clic sans Node, réseau ni WebGL."""
 import json
+import openpyxl
 from html import escape
 from pathlib import Path
 
@@ -41,14 +42,38 @@ def publish():
     page = """<!doctype html><html lang="fr"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Settat Digital Twin · Soutenance hors connexion</title>
+<script defer src="data/tableau.js"></script><script defer src="recit.js"></script>
 <style>
-body{background:#0c1827;color:#effbff;font:18px/1.6 system-ui;max-width:840px;margin:auto;padding:4vw}
+body{background:#0c1827;color:#effbff;font:18px/1.6 system-ui;margin:0}main{max-width:840px;margin:auto;padding:4vw}
 h1{font-size:clamp(25px,4vw,48px)}h2{font-size:18px}strong{color:#5edfe4;font-size:clamp(21px,3vw,34px)}
 section{padding:16px 0;border-top:1px solid #6b859a;break-inside:avoid}
 @media print{body,strong{color:black;background:white;font-size:11pt}h1,h2{font-size:13pt}section,p,h2{margin:0;padding:3px}}
-</style><h1>SETTAT DIGITAL TWIN</h1><p>Province de Settat · RGPH 2004, 2014 et 2024 · Fiche hors connexion</p>"""
-    page += sections + '<footer>INNIA Settat · HCP · Carnets 04 à 07. Transcriptions partiellement vérifiées.</footer></html>'
+</style><settat-recit></settat-recit><main><h1>SETTAT DIGITAL TWIN</h1><p>Province de Settat · RGPH 2004, 2014 et 2024 · Fiche hors connexion</p>"""
+    page += sections + '<footer>INNIA Settat · HCP · Carnets 04 à 07. Transcriptions partiellement vérifiées.</footer></main></html>'
     (PUBLIC / 'soutenance.html').write_text(page, encoding='utf-8')
+    # Script classique pour permettre aussi l'ouverture directe par file://.
+    workbook = openpyxl.load_workbook(PUBLIC.parents[1] / 'data/cleaned/Settat_Dataset_Analyse_Fiable_2004_2024.xlsx', read_only=True, data_only=True)
+    circles = {r[0]: r[5] for r in workbook['Communes_Clean'].iter_rows(min_row=2, values_only=True)}
+    workbook.close()
+    places = {}
+    for row in data['places']:
+        unit = places.setdefault(row['code'], {'name': row['name'], 'kind': row['kind']})
+        unit[row['year']] = row['population']
+        if row['year'] == 2024:
+            unit.update(circle=circles[row['code']], households=row['households'])
+    atlas = json.loads((PUBLIC / 'data/communes.geojson').read_text(encoding='utf-8'))
+    def project(point):
+        return round((point[0]+8.5)*300), round((33.5-point[1])*355)
+    shapes = []
+    for feature in atlas['features']:
+        props = feature['properties']
+        points = list(dict.fromkeys(project(p) for p in feature['geometry']['coordinates'][0]))
+        shapes.append(dict(name=props['name'], path='M'+' '.join(f'{x},{y}' for x,y in points)+'Z',
+                           point=project(props['point'])))
+    payload = dict(units=list(places.values()), shapes=shapes,
+                   province=[series[y,'Province'][0] for y in (2004,2014,2024)],
+                   urban=[series[y,'Urbain'][0] for y in (2004,2014,2024)])
+    (PUBLIC / 'data/tableau.js').write_text('window.settatStory = ' + json.dumps(payload,ensure_ascii=False) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

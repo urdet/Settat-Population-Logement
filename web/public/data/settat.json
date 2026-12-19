@@ -551,6 +551,7 @@
       "kind": "commune_urbaine",
       "year": 2004,
       "population": 28492,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -560,6 +561,7 @@
       "kind": "commune_urbaine",
       "year": 2014,
       "population": 33105,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -569,6 +571,7 @@
       "kind": "commune_urbaine",
       "year": 2024,
       "population": 33469,
+      "circle": null,
       "households": 8161,
       "link": 1
     },
@@ -578,6 +581,7 @@
       "kind": "commune_urbaine",
       "year": 2004,
       "population": 16222,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -587,6 +591,7 @@
       "kind": "commune_urbaine",
       "year": 2014,
       "population": 19235,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -596,6 +601,7 @@
       "kind": "commune_urbaine",
       "year": 2024,
       "population": 19438,
+      "circle": null,
       "households": 4457,
       "link": 1
     },
@@ -605,6 +611,7 @@
       "kind": "commune_urbaine",
       "year": 2004,
       "population": 5025,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -614,6 +621,7 @@
       "kind": "commune_urbaine",
       "year": 2014,
       "population": 6057,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -623,6 +631,7 @@
       "kind": "commune_urbaine",
       "year": 2024,
       "population": 5772,
+      "circle": null,
       "households": 1350,
       "link": 1
     },
@@ -632,6 +641,7 @@
       "kind": "commune_urbaine",
       "year": 2004,
       "population": 9166,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -641,6 +651,7 @@
       "kind": "commune_urbaine",
       "year": 2014,
       "population": 8697,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -650,6 +661,7 @@
       "kind": "commune_urbaine",
       "year": 2024,
       "population": 8027,
+      "circle": null,
       "households": 1927,
       "link": 1
     },
@@ -659,6 +671,7 @@
       "kind": "commune_urbaine",
       "year": 2004,
       "population": 117375,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -668,6 +681,7 @@
       "kind": "commune_urbaine",
       "year": 2014,
       "population": 142250,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -677,6 +691,7 @@
       "kind": "commune_urbaine",
       "year": 2024,
       "population": 171556,
+      "circle": null,
       "households": 45185,
       "link": 1
     },
@@ -686,6 +701,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8038,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -695,6 +711,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8120,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -704,6 +721,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9151,
+      "circle": "Ben Ahmed Chamalia",
       "households": 1765,
       "link": 1
     },
@@ -713,6 +731,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 9385,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -722,6 +741,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 9539,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -731,6 +751,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9718,
+      "circle": "Ben Ahmed Chamalia",
       "households": 2017,
       "link": 1
     },
@@ -740,6 +761,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8673,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -749,6 +771,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8582,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -758,6 +781,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 7455,
+      "circle": "Ben Ahmed Chamalia",
       "households": 1629,
       "link": 1
     },
@@ -767,6 +791,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8827,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -776,6 +801,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8514,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -785,6 +811,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 7508,
+      "circle": "Ben Ahmed Chamalia",
       "households": 1764,
       "link": 1
     },
@@ -794,6 +821,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 11503,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -803,6 +831,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 12306,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -812,6 +841,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 12787,
+      "circle": "Ben Ahmed Chamalia",
       "households": 2653,
       "link": 1
     },
@@ -821,6 +851,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 10844,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -830,6 +861,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 10187,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -839,6 +871,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9081,
+      "circle": "Ben Ahmed Chamalia",
       "households": 2091,
       "link": 1
     },
@@ -848,6 +881,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 13910,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -857,6 +891,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 14037,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -866,6 +901,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 13759,
+      "circle": "Ben Ahmed Chamalia",
       "households": 2839,
       "link": 1
     },
@@ -875,6 +911,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8303,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -884,6 +921,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8703,
+      "circle": "Ben Ahmed Chamalia",
       "households": null,
       "link": 1
     },
@@ -893,6 +931,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 8972,
+      "circle": "Ben Ahmed Chamalia",
       "households": 1996,
       "link": 1
     },
@@ -902,6 +941,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 11249,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -911,6 +951,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 11789,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -920,6 +961,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 11088,
+      "circle": "Ben Ahmed Janoubia",
       "households": 2281,
       "link": 1
     },
@@ -929,6 +971,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8876,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -938,6 +981,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8376,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -947,6 +991,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 7926,
+      "circle": "Ben Ahmed Janoubia",
       "households": 1738,
       "link": 1
     },
@@ -956,6 +1001,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 7126,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -965,6 +1011,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 6991,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -974,6 +1021,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 7075,
+      "circle": "Ben Ahmed Janoubia",
       "households": 1506,
       "link": 1
     },
@@ -983,6 +1031,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 7925,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -992,6 +1041,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8081,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1001,6 +1051,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9513,
+      "circle": "Ben Ahmed Janoubia",
       "households": 1964,
       "link": 1
     },
@@ -1010,6 +1061,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 11961,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1019,6 +1071,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 12341,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1028,6 +1081,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 12096,
+      "circle": "Ben Ahmed Janoubia",
       "households": 2537,
       "link": 1
     },
@@ -1037,6 +1091,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 11969,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1046,6 +1101,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 11133,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1055,6 +1111,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 10683,
+      "circle": "Ben Ahmed Janoubia",
       "households": 2302,
       "link": 1
     },
@@ -1064,6 +1121,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 9747,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1073,6 +1131,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 10245,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1082,6 +1141,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9427,
+      "circle": "Ben Ahmed Janoubia",
       "households": 1916,
       "link": 1
     },
@@ -1091,6 +1151,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 18687,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1100,6 +1161,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 20732,
+      "circle": "Ben Ahmed Janoubia",
       "households": null,
       "link": 1
     },
@@ -1109,6 +1171,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 22360,
+      "circle": "Ben Ahmed Janoubia",
       "households": 4566,
       "link": 1
     },
@@ -1118,6 +1181,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 5166,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1127,6 +1191,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 4699,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1136,6 +1201,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 3992,
+      "circle": "El Borouj",
       "households": 886,
       "link": 1
     },
@@ -1145,6 +1211,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 12722,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1154,6 +1221,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 12930,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1163,6 +1231,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 12092,
+      "circle": "El Borouj",
       "households": 2646,
       "link": 1
     },
@@ -1172,6 +1241,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 16570,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1181,6 +1251,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 17454,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1190,6 +1261,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 17411,
+      "circle": "El Borouj",
       "households": 3639,
       "link": 1
     },
@@ -1199,6 +1271,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 10262,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1208,6 +1281,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 11419,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1217,6 +1291,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 10493,
+      "circle": "El Borouj",
       "households": 2073,
       "link": 1
     },
@@ -1226,6 +1301,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 7482,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1235,6 +1311,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 7180,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1244,6 +1321,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 6159,
+      "circle": "El Borouj",
       "households": 1186,
       "link": 1
     },
@@ -1253,6 +1331,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 6241,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1262,6 +1341,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 6673,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1271,6 +1351,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 5871,
+      "circle": "El Borouj",
       "households": 1104,
       "link": 1
     },
@@ -1280,6 +1361,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 7402,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1289,6 +1371,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 6507,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1298,6 +1381,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 5393,
+      "circle": "El Borouj",
       "households": 1160,
       "link": 1
     },
@@ -1307,6 +1391,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 3609,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1316,6 +1401,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 3021,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1325,6 +1411,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 2521,
+      "circle": "El Borouj",
       "households": 572,
       "link": 1
     },
@@ -1334,6 +1421,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 10844,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1343,6 +1431,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 11581,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1352,6 +1441,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 11410,
+      "circle": "El Borouj",
       "households": 2313,
       "link": 1
     },
@@ -1361,6 +1451,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 9283,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1370,6 +1461,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 9687,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1379,6 +1471,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9731,
+      "circle": "El Borouj",
       "households": 1773,
       "link": 1
     },
@@ -1388,6 +1481,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 4832,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1397,6 +1491,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 5081,
+      "circle": "El Borouj",
       "households": null,
       "link": 1
     },
@@ -1406,6 +1501,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 4150,
+      "circle": "El Borouj",
       "households": 837,
       "link": 1
     },
@@ -1415,6 +1511,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 9312,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1424,6 +1521,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 9084,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1433,6 +1531,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 8462,
+      "circle": "Settat Chamalia",
       "households": 1906,
       "link": 1
     },
@@ -1442,6 +1541,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 5722,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1451,6 +1551,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 5527,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1460,6 +1561,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 5104,
+      "circle": "Settat Chamalia",
       "households": 1182,
       "link": 1
     },
@@ -1469,6 +1571,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 7202,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1478,6 +1581,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 7394,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1487,6 +1591,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 7018,
+      "circle": "Settat Chamalia",
       "households": 1515,
       "link": 1
     },
@@ -1496,6 +1601,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 22121,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1505,6 +1611,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 20802,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1514,6 +1621,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 22419,
+      "circle": "Settat Chamalia",
       "households": 4360,
       "link": 1
     },
@@ -1523,6 +1631,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 10194,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1532,6 +1641,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 9525,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1541,6 +1651,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 8426,
+      "circle": "Settat Chamalia",
       "households": 2090,
       "link": 1
     },
@@ -1550,6 +1661,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 7324,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1559,6 +1671,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 7066,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1568,6 +1681,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 6396,
+      "circle": "Settat Chamalia",
       "households": 1468,
       "link": 1
     },
@@ -1577,6 +1691,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 12810,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1586,6 +1701,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 13839,
+      "circle": "Settat Chamalia",
       "households": null,
       "link": 1
     },
@@ -1595,6 +1711,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 14165,
+      "circle": "Settat Chamalia",
       "households": 3062,
       "link": 1
     },
@@ -1604,6 +1721,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 11957,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1613,6 +1731,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 13031,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1622,6 +1741,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 13099,
+      "circle": "Settat Janoubia",
       "households": 2361,
       "link": 1
     },
@@ -1631,6 +1751,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 9449,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1640,6 +1761,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 9818,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1649,6 +1771,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9272,
+      "circle": "Settat Janoubia",
       "households": 2114,
       "link": 1
     },
@@ -1658,6 +1781,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8752,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1667,6 +1791,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 9355,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1676,6 +1801,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 9331,
+      "circle": "Settat Janoubia",
       "households": 2106,
       "link": 1
     },
@@ -1685,6 +1811,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 13944,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1694,6 +1821,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 13866,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1703,6 +1831,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 13153,
+      "circle": "Settat Janoubia",
       "households": 2748,
       "link": 1
     },
@@ -1712,6 +1841,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 8510,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1721,6 +1851,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 8949,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1730,6 +1861,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 8203,
+      "circle": "Settat Janoubia",
       "households": 1827,
       "link": 1
     },
@@ -1739,6 +1871,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 10414,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1748,6 +1881,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 10410,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1757,6 +1891,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 10511,
+      "circle": "Settat Janoubia",
       "households": 2223,
       "link": 1
     },
@@ -1766,6 +1901,7 @@
       "kind": "commune_rurale",
       "year": 2004,
       "population": 11815,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1775,6 +1911,7 @@
       "kind": "commune_rurale",
       "year": 2014,
       "population": 11976,
+      "circle": "Settat Janoubia",
       "households": null,
       "link": 1
     },
@@ -1784,6 +1921,7 @@
       "kind": "commune_rurale",
       "year": 2024,
       "population": 11822,
+      "circle": "Settat Janoubia",
       "households": 2317,
       "link": 1
     },
@@ -1793,6 +1931,7 @@
       "kind": "centre_urbain",
       "year": 2004,
       "population": 3638,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -1802,6 +1941,7 @@
       "kind": "centre_urbain",
       "year": 2014,
       "population": 3614,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -1811,6 +1951,7 @@
       "kind": "centre_urbain",
       "year": 2024,
       "population": 3561,
+      "circle": null,
       "households": 832,
       "link": 1
     },
@@ -1820,6 +1961,7 @@
       "kind": "centre_urbain",
       "year": 2004,
       "population": 1890,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -1829,6 +1971,7 @@
       "kind": "centre_urbain",
       "year": 2014,
       "population": 2471,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -1838,6 +1981,7 @@
       "kind": "centre_urbain",
       "year": 2024,
       "population": 2917,
+      "circle": null,
       "households": 721,
       "link": 1
     },
@@ -1847,6 +1991,7 @@
       "kind": "centre_urbain",
       "year": 2004,
       "population": 2396,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -1856,6 +2001,7 @@
       "kind": "centre_urbain",
       "year": 2014,
       "population": 2205,
+      "circle": null,
       "households": null,
       "link": 1
     },
@@ -1865,6 +2011,7 @@
       "kind": "centre_urbain",
       "year": 2024,
       "population": 2349,
+      "circle": null,
       "households": 559,
       "link": 1
     }

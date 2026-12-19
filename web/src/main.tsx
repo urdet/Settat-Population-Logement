@@ -31,6 +31,7 @@ import { readAtlas, type Atlas, modes, type Selection } from './atlas'
 import { Viewport } from './Viewport'
 import { Panel, Dock, Method } from './Analytics'
 import { Explorer } from './Explorer'
+import { Demography } from './Demography'
 import { narrative } from './Story'
 import './style.css'
 const icons = [LayoutGrid, UsersRound, ChartPie, House, Building2, Columns2, Database, BookOpen]
@@ -50,7 +51,7 @@ function fromUrl() {
     year = Number(params.get('annee')),
     metric = Number(params.get('mesure'))
   return {
-    mode: Number.isInteger(mode) && modes[mode] ? mode : 0,
+    mode: mode === 8 ? 1 : Number.isInteger(mode) && modes[mode] ? mode : 0,
     year: years.includes(year) ? year : 2024,
     code: params.get('unite') ?? '',
     metric: Number.isInteger(metric) && metric >= 0 && metric < 10 ? metric : 0,
@@ -86,6 +87,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
   const { mode, year, code } = view
   const active = story[step]
   const guided = step !== -1
+  const demographic = mode === 1 && !guided
   const side = useRef<HTMLDivElement>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const closeDialog = () => {
@@ -107,7 +109,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
   const select = (value: string) => {
     if (!guided) {
       set({ ...view, code: value })
-      if (value && mode < 6) expand(true)
+      if (value && mode < 6 && mode !== 1) expand(true)
     }
   }
   function change(next: Partial<Selection>) {
@@ -117,7 +119,8 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
   function open(target: number) {
     if (guided) return
     if (target >= 6) beforeDialog.current = view
-    expand(target < 6 && target > 0)
+    expand(target < 6 && target > 1)
+    if (target === 1) collapse(false)
     const metric =
       target === 4
         ? 4
@@ -305,7 +308,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
           </div>
         )}
         {warning && <p role="alert">{warning}</p>}
-        <div className={'dock' + (collapsed ? ' collapsed' : '')}>
+        <div className={'dock' + (collapsed ? ' collapsed' : demographic ? ' demographic' : '')}>
           <div
             className="handle"
             role="separator"
@@ -345,7 +348,9 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
           >
             <ChevronDown />
           </button>
-          {!collapsed ? <Dock context={context} choose={choose} /> : <span>Analyses statistiques</span>}
+          {collapsed ? <span>Analyses statistiques</span> : demographic ? (
+            <Demography context={context} choose={choose} open={open} />
+          ) : <Dock context={context} choose={choose} />}
         </div>
       </div>
       <div ref={side} className={'panel' + (mobile ? ' expanded' : '')}>

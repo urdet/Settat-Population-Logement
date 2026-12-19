@@ -58,6 +58,7 @@ const schema = z.object({
         code: z.string().regex(/^SET_\d{3}$/),
         name: z.string(),
         kind: z.enum(['commune_urbaine', 'commune_rurale', 'centre_urbain']),
+        circle: z.string().nullable(),
         population: count,
         households: count.nullable(),
         link,
