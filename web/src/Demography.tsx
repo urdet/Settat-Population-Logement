@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
-import { ArrowRight, Maximize2, Minimize2, Pause, Play, Info } from 'lucide-react'
+import { ArrowRight, Pause, Play } from 'lucide-react'
+import { ChartPanel } from './ChartPanel'
 import type { Context } from './atlas'
 import { fmt, values, years, type Data } from './data'
-import './demography.css'
 
 const tabs = ['Évolution', 'Territoires', 'Classements', 'Trajectoires', '49 unités']
-const colors = ['var(--cyan)', 'var(--purple)', '#ffc16e', '#79e3ae']
+const colors = ['var(--cyan)', 'var(--purple)', 'var(--gold)', 'var(--mint)']
 const trends = ['Hausse continue', 'Baisse continue', 'Reprise', 'Retournement', 'Palier']
 const signed = (n: number, percent = false) =>
   (n > 0 ? '+' : '') + fmt(n, percent ? 2 : 0) + (percent ? ' %' : '')
@@ -60,7 +60,7 @@ function Ranking({ context, units, preview = false, choose }: Props & { preview?
       {rows.map((u,i)=><button className="dm-row" key={u.code} aria-pressed={u.code===code}
         onClick={()=>select(code===u.code?'':u.code)}>
         <small>{String(i+1).padStart(2,'0')}</small><span>{u.name}</span>
-        <i><b style={{width: 100*u.value/rows[0].value+'%', background:u.value<0?'#ff927f':colors[i?1:0]}}/></i>
+        <i><b style={{width: 100*u.value/rows[0].value+'%', background:u.value<0?'var(--loss)':colors[i?1:0]}}/></i>
         <strong>{measure?signed(u.value,pct):fmt(u.value)}</strong>
       </button>)}
     </div>
@@ -88,7 +88,7 @@ function Breakdown({units}: {units:Units}) {
         {volume?years.map(y=><th key={y}>{y}</th>):<th colSpan={2}>2004 → 2024</th>}</tr></thead>
         <tbody>{rows.map(r=><tr key={r.label}><td>{r.label}</td>
           {volume?r.pop.map((n,i)=><td key={i}>{fmt(n)}</td>):<>
-            <td style={{width:'27%'}}><i><b style={{width:100*Math.abs(r.rate)/max+'%',background:r.rate<0?'#ff927f':'var(--cyan)'}}/></i></td>
+            <td style={{width:'27%'}}><i><b style={{width:100*Math.abs(r.rate)/max+'%',background:r.rate<0?'var(--loss)':'var(--cyan)'}}/></i></td>
             <td className={r.rate<0?'dm-down':'dm-up'}>{signed(r.rate,true)}</td></>}</tr>)}</tbody></table>
     </div>
     <div>
@@ -99,7 +99,7 @@ function Breakdown({units}: {units:Units}) {
         const down=units.filter(u=>u.pop[b]<u.pop[a]).length
         return <div className="dm-split" key={a+':'+b}>
           <span>{years[a]} – {years[b]}</span><strong>{up} en hausse · {down} en baisse</strong>
-          <i style={{background:'#ff927f'}}><b style={{width:100*up/units.length+'%'}}/></i>
+          <i style={{background:'var(--loss)'}}><b style={{width:100*up/units.length+'%'}}/></i>
         </div>
       })}
       <p>Les cinq cercles détaillent les communes rurales. Les centres urbains sont comptés séparément.</p>
@@ -182,18 +182,11 @@ export function Demography({context,choose,open}:{context:Context;choose:(year:n
   const {data,year,code}=context
   const units=useMemo(()=>series(data),[data])
   const [tab,switchTab]=useState(0)
-  const [large,enlarge]=useState(false)
   const selected=units.find(u=>u.code===code)
   const totals=years.map((y,i)=>selected?selected.pop[i]:values(data,y)[0])
   const city=units.find(u=>u.name==='Settat')!
   const share=100*city.gain/(values(data,2024)[0]-values(data,2004)[0])
-  return <div className={'dm'+(large?' dm-large':'')}>
-    <div className="dm-head">
-      <div className="dm-tabs">{tabs.map((t,i)=><button key={t} aria-pressed={tab===i} onClick={()=>switchTab(i)}>{t}</button>)}</div>
-      <button aria-label="Sources démographiques" title="Sources et limites" onClick={()=>open(7)}><Info/></button>
-      <button aria-label={large?'Revoir la carte':'Agrandir les graphiques'} title={large?'Revoir la carte':'Agrandir les graphiques'} onClick={()=>enlarge(!large)}>{large?<Minimize2/>:<Maximize2/>}</button>
-    </div>
-    <div className="dm-body" key={tab}>
+  return <ChartPanel tabs={tabs} tab={tab} switchTab={switchTab} open={open}>
       {tab===0 && <div className="dm-pair">
         <div>
           <h3>{selected?.name??'Population provinciale'} <small>Habitants</small></h3>
@@ -220,6 +213,5 @@ export function Demography({context,choose,open}:{context:Context;choose:(year:n
       {tab===2&&<Ranking context={context} units={units} choose={choose}/>}
       {tab===3&&<Compare context={context} units={units}/>}
       {tab===4&&<Directory context={context} units={units}/>}
-    </div>
-  </div>
+  </ChartPanel>
 }

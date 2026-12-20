@@ -4,6 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#060f1c">
+    <script>
+      try {
+        if (localStorage.getItem('settat-theme') === 'light') {
+          document.documentElement.dataset.theme = 'light'
+          document.querySelector('meta[name="theme-color"]').content = '#f5f8fc'
+        }
+      } catch {}
+    </script>
     <link rel="icon" href="/mark.svg" type="image/svg+xml">
     <title>SETTAT DIGITAL TWIN · Intelligence démographique et territoriale</title>
   </head>

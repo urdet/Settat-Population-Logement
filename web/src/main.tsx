@@ -21,6 +21,8 @@ import {
   X,
   GripHorizontal,
   PanelRight,
+  Sun,
+  Moon,
   Layers,
 } from 'lucide-react'
 import '@fontsource-variable/inter'
@@ -32,8 +34,32 @@ import { Viewport } from './Viewport'
 import { Panel, Dock, Method } from './Analytics'
 import { Explorer } from './Explorer'
 import { Demography } from './Demography'
+import { TopicCharts } from './TopicCharts'
+import { comparisonPeriod, Temporal } from './Temporal'
 import { narrative } from './Story'
 import './style.css'
+import './theme.css'
+
+function ThemeSwitch() {
+  const [light, setLight] = useState(document.documentElement.dataset.theme === 'light')
+  const label = light ? 'Passer au thème sombre' : 'Passer au thème clair'
+  function toggle() {
+    const theme = light ? 'dark' : 'light'
+    document.documentElement.dataset.theme = theme
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#060f1c' : '#f5f8fc')
+    setLight(!light)
+    try {
+      localStorage.setItem('settat-theme', theme)
+    } catch {
+      // The switch remains usable when the browser blocks storage.
+    }
+  }
+  return (
+    <button className="themeSwitch" aria-label={label} title={label} onClick={toggle}>
+      {light ? <Moon /> : <Sun />}
+    </button>
+  )
+}
 const icons = [LayoutGrid, UsersRound, ChartPie, House, Building2, Columns2, Database, BookOpen]
 const short = [
   'Ensemble',
@@ -74,6 +100,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
     return route
   })
   const [dock, setDock] = useState(0)
+  const [longPeriod, setLongPeriod] = useState(() => new URLSearchParams(location.search).get('periode') === '20')
   const [collapsed, collapse] = useState(false)
   const [mobile, expand] = useState(false)
   const [full, setFull] = useState(false)
@@ -85,9 +112,10 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
   const beforeDialog = useRef<Selection | null>(null)
   const story = narrative(data)
   const { mode, year, code } = view
+  const period = comparisonPeriod(year, longPeriod)
   const active = story[step]
   const guided = step !== -1
-  const demographic = mode === 1 && !guided
+  const tabbed = mode >= 1 && mode <= 5 && !guided
   const side = useRef<HTMLDivElement>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const closeDialog = () => {
@@ -109,7 +137,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
   const select = (value: string) => {
     if (!guided) {
       set({ ...view, code: value })
-      if (value && mode < 6 && mode !== 1) expand(true)
+      if (value && mode < 6 && !tabbed) expand(true)
     }
   }
   function change(next: Partial<Selection>) {
@@ -119,8 +147,8 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
   function open(target: number) {
     if (guided) return
     if (target >= 6) beforeDialog.current = view
-    expand(target < 6 && target > 1)
-    if (target === 1) collapse(false)
+    expand(false)
+    if (target >= 1 && target <= 5) collapse(false)
     const metric =
       target === 4
         ? 4
@@ -139,6 +167,8 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
     url.searchParams.set('mode', String(mode))
     url.searchParams.set('annee', String(year))
     url.searchParams.set('mesure', String(view.metric))
+    if (mode === 5 && longPeriod && year !== 2014) url.searchParams.set('periode', '20')
+    else url.searchParams.delete('periode')
     if (mode !== 6) {
       url.searchParams.delete('recherche')
       url.searchParams.delete('milieu')
@@ -146,10 +176,18 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
     if (code) url.searchParams.set('unite', code)
     else url.searchParams.delete('unite')
     history.replaceState(null, '', url)
-  }, [view, guided, mode, year, code])
+  }, [view, guided, mode, year, code, longPeriod])
   useEffect(() => {
     side.current?.scrollTo(0, 0)
   }, [step, mode, code])
+  useEffect(() => {
+    if (guided) return
+    const activeButton = document.querySelector('nav button[aria-pressed=true]')
+    const reveal = () => activeButton?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+    reveal()
+    window.addEventListener('resize', reveal)
+    return () => window.removeEventListener('resize', reveal)
+  }, [mode, guided])
   useEffect(() => {
     if (mode >= 6) dialog.current?.showModal()
     else dialog.current?.close()
@@ -200,7 +238,10 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
     window.addEventListener('keydown', leave)
     return () => window.removeEventListener('keydown', leave)
   })
-  const choose = (value: number) => change({ year: value })
+  const choose = (value: number) => {
+    if (mode === 5 && value === 2014) setLongPeriod(false)
+    change({ year: value })
+  }
   const resize = (value: number) => setDock(Math.min(innerHeight * 0.53, Math.max(170, value)))
   async function fullscreen() {
     try {
@@ -257,6 +298,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
           ))}
         </div>
         <div className="actions">
+          <ThemeSwitch />
           <button className="storyButton" onClick={() => advance(guided ? -1 : 0)}>
             {guided ? <X /> : <Play fill="currentColor" />}
             {guided ? 'Quitter' : 'Mode récit'}
@@ -308,7 +350,7 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
           </div>
         )}
         {warning && <p role="alert">{warning}</p>}
-        <div className={'dock' + (collapsed ? ' collapsed' : demographic ? ' demographic' : '')}>
+        <div className={'dock' + (collapsed ? ' collapsed' : tabbed ? ' demographic' : '')}>
           <div
             className="handle"
             role="separator"
@@ -348,8 +390,13 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
           >
             <ChevronDown />
           </button>
-          {collapsed ? <span>Analyses statistiques</span> : demographic ? (
+          {collapsed ? <span>Analyses statistiques</span> : tabbed && mode === 1 ? (
             <Demography context={context} choose={choose} open={open} />
+          ) : tabbed && mode === 5 ? (
+            <Temporal context={context} period={period} open={open}
+              choose={(year, long) => { setLongPeriod(long); choose(year) }} />
+          ) : tabbed ? (
+            <TopicCharts key={mode} context={context} choose={choose} open={open} changeMetric={metric => change({metric})} />
           ) : <Dock context={context} choose={choose} />}
         </div>
       </div>
@@ -409,7 +456,8 @@ function App({ data, atlas }: { data: Data; atlas: Atlas | null }) {
           </div>
         ) : null}
         <div inert={guided} key={mode}>
-          <Panel context={context} open={open} change={(metric) => change({ metric })} />
+          <Panel context={context} open={open} change={(metric) => change({ metric })}
+            period={mode === 5 && !guided ? period : undefined} />
         </div>
       </div>
       <dialog ref={dialog} aria-label={modes[mode]} onCancel={closeDialog}>

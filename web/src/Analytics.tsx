@@ -19,10 +19,12 @@ export function Panel({
   context,
   open,
   change,
+  period,
 }: {
   context: Context
   open: (mode: number) => void
   change: (metric: number) => void
+  period?: number[]
 }) {
   const { data, code, year, mode, metric } = context
   const place = data.places.find((row) => row.code === code && row.year === year)
@@ -61,6 +63,9 @@ export function Panel({
     'Écart urbain − rural : ' +
       fmt(urban - rural, 1) +
       ' points. Les équipements ne sont pas exclusifs. Une fosse septique n’est pas un raccordement au réseau.',
+    period ? 'De ' + period[0] + ' à ' + period[1] + ', la province gagne ' +
+      fmt(values(data,period[1])[0] - values(data,period[0])[0]) + ' habitants et ' +
+      fmt(values(data,period[1])[1] - values(data,period[0])[1]) + ' ménages.' :
     'En 2024, à ratio ménages / habitants de 2004 constant : environ ' +
       fmt((end[0] * start[1]) / start[0]) +
       ' ménages. Simulation comptable, pas une prévision.',

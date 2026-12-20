@@ -1,0 +1,83 @@
+.time-period, .time-title, .time-choices {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.time-period {
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.time-period button {
+  font: 500 11px var(--num);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 12px;
+  gap: 7px;
+}
+.time-period button[aria-pressed=true] {
+  background: color-mix(in srgb, var(--cyan) 11%, transparent);
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+.time-period button svg.lucide { width: 13px; height: 13px }
+.time-period small { margin-left: auto }
+.time-bars .dm-legend { margin: 6px 0 }
+.time-title { justify-content: space-between; font-size: 11px; margin: 8px 0 2px }
+.time-title strong, .time-bar span, .time-delta strong, .time-ranks strong {
+  font: 500 11px var(--num);
+  text-align: right;
+}
+.time-bar {
+  display: grid;
+  grid-template-columns: 1fr 66px;
+  align-items: center;
+  gap: 10px;
+  margin: 3px 0;
+}
+.time-bar:last-child i b { background: var(--purple) }
+.time-deltas { margin: 9px 0 }
+.time-delta, .time-ranks button {
+  display: grid;
+  grid-template-columns: minmax(88px,28%) 1fr 75px;
+  gap: 8px;
+  width: 100%;
+  align-items: center;
+  padding: 7px 0;
+  text-align: left;
+  font-size: 11px;
+}
+.time-delta i { position: relative }
+.time-delta i b { position:absolute }
+.time-delta i:after {
+  content:'';
+  position: absolute;
+  left:50%;
+  inset-block:0;
+  width:1px;
+  background:var(--muted);
+}
+.time-choices select { min-width: 0; width: 46% }
+.time-choices select:first-child { border-left:3px solid var(--cyan) }
+.time-choices select:nth-child(2) { border-left:3px solid var(--purple) }
+.time-lines {
+  display: block;
+  width: 100%;
+  height: clamp(125px, 17vh, 210px);
+  margin-top: 7px;
+  font: 11px var(--num);
+  text-anchor: middle;
+}
+.time-ranks { margin-top: 10px }
+.time-ranks button { grid-template-columns:minmax(120px,26%) 1fr 82px; padding:9px 0 }
+.time-ranks button:is(:hover,[aria-pressed=true]) {
+  background: color-mix(in srgb, var(--cyan) 10%, transparent);
+}
+.dm-large .time-lines { height:auto; max-height:300px }
+.dm-large :is(.time-bar,.time-title,.time-delta) { margin-block:14px; font-size:13px }
+.dm-large .time-bar i, .dm-large .time-bar i b { height:16px }
+@container (max-width:560px) {
+  .time-period { gap:4px }
+  .time-period small { display:none }
+  .time-period button { flex:1; gap:3px; padding:7px 1px; font-size:10px }
+  .time-delta { grid-template-columns: 90px 1fr 64px }
+}

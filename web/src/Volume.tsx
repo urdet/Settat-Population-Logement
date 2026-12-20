@@ -112,7 +112,17 @@ export default function Volume(props: Props) {
       return
     }
     engine.current = map
+    const updateTheme = () => {
+      if (!map.getLayer('base')) return
+      const light = document.documentElement.dataset.theme === 'light'
+      map.setPaintProperty('base', 'background-color', light ? '#d4e3ec' : '#091a2b')
+      map.setPaintProperty('photo', 'raster-opacity', light ? 0.25 : 0.42)
+      map.setPaintProperty('footprint', 'fill-outline-color', light ? '#367387' : '#92edf4')
+    }
+    const themeObserver = new MutationObserver(updateTheme)
+    themeObserver.observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']})
     map.on('load', () => {
+      updateTheme()
       update()
       focus()
       for (const { properties } of latest.current.shapes) {
@@ -141,6 +151,7 @@ export default function Volume(props: Props) {
     const observer = new ResizeObserver(() => map.resize())
     observer.observe(container.current!)
     return () => {
+      themeObserver.disconnect()
       observer.disconnect()
       engine.current = null
       map.remove()

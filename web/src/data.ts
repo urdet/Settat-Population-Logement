@@ -18,7 +18,19 @@ export const units = ['habitants', 'ménages', 'personnes par ménage', ...Array
 const year = z.number().refine((value) => years.includes(value))
 const count = z.number().int().positive()
 const link = z.number().int().nonnegative()
+const share = z.number().min(0).max(100)
+const byArea = z.array(share).length(3)
+const historyByArea = z.record(z.string(), z.array(z.array(share.nullable()).length(3)).length(3))
 const schema = z.object({
+  topics: z.object({
+    ages2014: z.array(byArea).length(2),
+    sex2024: z.array(share).length(2),
+    buildingAge: historyByArea,
+    tenure: historyByArea,
+    environment: z.record(z.string(), byArea),
+    stock: z.array(z.object({label: z.string(), share, estimate: count})).length(3),
+    comfort: z.array(z.record(z.string(), byArea)).length(2),
+  }),
   pyramid: z
     .array(
       z.object({

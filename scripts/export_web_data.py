@@ -28,6 +28,45 @@ def check(condition, message):
         raise ValueError(message)
 
 
+def topic_data():
+    """Compléments des carnets 04 et 06, dans l'ordre Province, Urbain, Rural."""
+    def percentage(value):
+        number = float(value)
+        check(0 <= number <= 100, value)
+        return number
+
+    def by_area(row):
+        return [percentage(row[area]) for area in AREAS]
+
+    def history(name):
+        rows = table(name)
+        result = {}
+        for label in dict.fromkeys(row['indicateur'] for row in rows):
+            group = {r['milieu']: r for r in rows if r['indicateur'] == label}
+            result[label] = [
+                [percentage(group[area][str(y)]) if group[area][str(y)] else None
+                 for area in AREAS] for y in YEARS
+            ]
+        return result
+
+    age_rows = {r['milieu']: r for r in table('structure_parts_age_par_milieu_2014')}
+    sex = {r['sexe']: percentage(r['part_pct']) for r in table('structure_parts_sexe_2024')}
+    check(math.isclose(sum(sex.values()), 100), sex)
+    comfort = table('logement_confort_type_2004_2014')
+    return dict(
+        ages2014=[[percentage(age_rows[area][key]) for key in ('0-14_pct', '15-59_pct', '60+_pct')]
+                  for area in ('urbain', 'rural')],
+        sex2024=[sex['Masculin'], sex['Feminin']],
+        buildingAge=history('logement_anciennete'),
+        tenure=history('logement_statut'),
+        environment={r['indicateur']: by_area(r) for r in table('logement_environnement_2024')},
+        stock=[dict(label=r['indicateur'], share=percentage(r['Part (%)']), estimate=int(r['Effectif estimé']))
+               for r in table('logement_parc_urbain_2024')],
+        comfort=[{r['indicateur']: by_area(r) for r in comfort if int(r['annee']) == y}
+                 for y in (2004, 2014)],
+    )
+
+
 def export():
     book = load_workbook(SOURCE, data_only=True)
     sources = []
@@ -124,7 +163,8 @@ def export():
             check(math.isclose(rate, float(change[label + ' (%)']), abs_tol=.00001), change)
     warnings = [row[0] for row in book['QC_Recalcule'].iter_rows(min_row=2, values_only=True)
                 if row[2] not in ('ok', 'corrige')]
-    data = dict(series=series, ages=ages, pyramid=pyramid, places=places, sources=sources)
+    data = dict(series=series, ages=ages, pyramid=pyramid, places=places, sources=sources,
+                topics=topic_data())
     manifest = dict(workbook=SOURCE.name, controls=CHECKS, metrics=METRICS, warnings=warnings,
                     counts={key: len(value) for key, value in data.items()})
     DEST.mkdir(parents=True, exist_ok=True)

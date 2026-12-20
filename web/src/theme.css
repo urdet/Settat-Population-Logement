@@ -1,0 +1,123 @@
+:root {
+  --gold: #ffc16e;
+  --mint: #79e3ae;
+  --loss: #ff927f;
+  --track: #203249;
+}
+.themeSwitch {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  color: var(--gold);
+  flex: none;
+}
+.themeSwitch:hover { background: var(--panel) }
+.brand { white-space: nowrap; flex: none }
+@media (min-width: 721px) and (max-width: 1050px) {
+  .actions { gap: 7px }
+  .territory div { max-width: 12vw }
+  .timeline { left: 53% }
+}
+@media (max-width: 720px) {
+  .themeSwitch { width: 29px; height: 29px }
+  .themeSwitch svg.lucide { width: 16px }
+  .actions { flex: none; gap: 6px }
+  .storyButton { white-space: nowrap }
+}
+
+:root[data-theme=light] {
+  color-scheme: light;
+  --cyan: #006d79;
+  --purple: #6251b6;
+  --gold: #a55a0a;
+  --mint: #15754b;
+  --loss: #b53833;
+  --bar: #fff;
+  --panel: #f9fbfe;
+  --line: #d2deea;
+  --muted: #52647a;
+  --track: #dfe8f0;
+  --ink: #12263d;
+  --soft: #e8eff6;
+  --wash: #ddf4f6;
+  --copy: #354d66;
+}
+[data-theme=light] body {
+  background: #eef4fa !important;
+  color: var(--ink) !important;
+}
+[data-theme=light] :is(.territory, .kpi strong, .donut small, .bar b, .ranks b,
+  .tc-kpis strong, .tc-rings b, .layerButton[aria-pressed=true], .mapTag, .loading, dialog) {
+  color: var(--ink);
+}
+[data-theme=light] :is(p, .insight p, .storyPanel p, .sub span, .kpi, nav button,
+  .dock .bar, .ranks button, .keys, .dm-legend, .tc-caption, .swatches span, label, caption, cite) {
+  color: var(--copy);
+}
+[data-theme=light] :is(.themeSwitch, .ranks button[aria-pressed=true], nav button[aria-pressed=true],
+  .timeline button[aria-pressed=true], .segmented button[aria-pressed=true]) { color: var(--cyan) }
+[data-theme=light] :is(.storyButton, .storyButton:hover:not(:disabled)) {
+  color: white;
+  background: var(--cyan);
+}
+[data-theme=light] .storyButton:hover:not(:disabled) { background: #07535d }
+[data-theme=light] .brand img { filter: brightness(.52) saturate(1.6) }
+[data-theme=light] :is(.timeline, .handle, .close, .controls button, thead, .loading) {
+  background: var(--soft);
+  color: var(--copy);
+}
+[data-theme=light] :is(.timeline button, .segmented button)[aria-pressed=true] {
+  background: var(--wash);
+  box-shadow: inset 0 0 0 1px #88c7ce;
+}
+[data-theme=light] :is(.kicon,.insight,.storyPanel,nav button[aria-pressed=true],
+  .dm-tools button[aria-pressed=true], .dm-head .dm-tabs button[aria-pressed=true]) {
+  background: var(--wash);
+}
+[data-theme=light] .k1 .kicon { background: #edeaff }
+[data-theme=light] .k2 .kicon { background: #fff0dc; color: var(--gold) }
+[data-theme=light] :is(.delta b) { color: var(--mint); background: #d9f6e7 }
+[data-theme=light] .delta .fall { color: var(--loss); background: #ffe8e6 }
+[data-theme=light] .notice { color: #844408 }
+[data-theme=light] :is(.sub span, .insight, .handle, .dock, .dm-tools button, dialog, .gridline) {
+  border-color: var(--line);
+}
+[data-theme=light] :is(input,select) {
+  background: #fff;
+  color: var(--ink);
+  border-color: #bccbd9;
+}
+[data-theme=light] :is(.dm-body,.panel) { scrollbar-color: #abbfd0 transparent }
+[data-theme=light] :is(.track,.dm i,.point b,.segments button) { background: var(--track) }
+[data-theme=light] .segments button[aria-pressed=true] { background: var(--cyan) }
+[data-theme=light] .dm-census i { background: var(--purple) }
+[data-theme=light] .dm .tc-range i b { background: #72889e }
+[data-theme=light] .dm .dm-down { color: var(--loss) }
+[data-theme=light] .dm-legend span.negative:before { background: var(--loss) }
+[data-theme=light] .tc-stack span { color: white }
+[data-theme=light] .tc-diff i:after { border-color: #879cad }
+[data-theme=light] :is(nav button:hover:not(:disabled),.ranks button:hover,.pair:hover,
+  .pair[aria-pressed=true],.dm-row:hover,.dm-row[aria-pressed=true],.dm-census:hover,
+  .dm .tc-range:hover,.tc-pyramid button:hover,.tc-pyramid button[aria-pressed=true]) {
+  background: var(--soft);
+  color: var(--cyan);
+}
+[data-theme=light] :focus-visible { outline-color: #905c0d }
+
+/* Keep the same census colour scale and satellite imagery in both themes. */
+[data-theme=light] .plane { background: #d4e3ec }
+[data-theme=light] .sat { opacity: .25; filter: grayscale(.88) }
+[data-theme=light] .viewport:after { box-shadow: inset 0 0 45px #1d466319 }
+[data-theme=light] .plane [data-zone] { stroke: #367387 }
+[data-theme=light] .plane .border { stroke: #076573 }
+[data-theme=light] .plane .halo { stroke: #ffffffa8 }
+[data-theme=light] .plane .highlight { stroke: #dc6705 }
+[data-theme=light] .outside text { fill: #334b60; stroke: #eef6fb }
+[data-theme=light] :is(.mapTop > *, .mapTools > *, .legend, .tip) {
+  background: #fffffffa;
+  border-color: #b8cada;
+  box-shadow: 0 3px 10px #293e561a;
+}
+[data-theme=light] .scale { color: white; background: #21344aa3 }
+[data-theme=light] .credit { color: white }

@@ -2020,5 +2020,285 @@
     "https://www.hcp.ma/reg-chaouia/docs/Publications/Serie_provinciale_Settat_%20RGPH_2014_finale.pdf",
     "https://www.hcp.ma/reg-chaouia/docs/Publications/Note%20province%20Settat_RGPH%202024_Arabe.pdf",
     "https://www.hcp.ma/reg-chaouia/docs/Publications/SERIE%20PROVINCIALE%20SETTAT.PDF"
-  ]
+  ],
+  "topics": {
+    "ages2014": [
+      [
+        26.89,
+        63.87,
+        9.24
+      ],
+      [
+        32.06,
+        57.72,
+        10.23
+      ]
+    ],
+    "sex2024": [
+      50.4,
+      49.6
+    ],
+    "buildingAge": {
+      "50 ans et plus": [
+        [
+          34.1,
+          11.5,
+          47.5
+        ],
+        [
+          38.2,
+          14.0,
+          54.8
+        ],
+        [
+          32.4,
+          12.0,
+          47.5
+        ]
+      ],
+      "Moins de 10 ans": [
+        [
+          11.5,
+          15.5,
+          9.2
+        ],
+        [
+          14.0,
+          20.4,
+          9.5
+        ],
+        [
+          16.9,
+          26.9,
+          9.4
+        ]
+      ]
+    },
+    "tenure": {
+      "Locataire": [
+        [
+          9.5,
+          24.6,
+          0.4
+        ],
+        [
+          8.9,
+          21.4,
+          0.3
+        ],
+        [
+          null,
+          24.6,
+          null
+        ]
+      ],
+      "Propriétaire": [
+        [
+          80.4,
+          63.6,
+          90.5
+        ],
+        [
+          84.9,
+          70.7,
+          94.6
+        ],
+        [
+          null,
+          66.4,
+          null
+        ]
+      ]
+    },
+    "environment": {
+      "Assainissement autres": [
+        30.3,
+        2.1,
+        51.3
+      ],
+      "Assainissement fosse septique": [
+        28.2,
+        3.6,
+        46.4
+      ],
+      "Assainissement réseau public": [
+        41.5,
+        94.3,
+        2.3
+      ],
+      "Déchets autres": [
+        2.0,
+        0.5,
+        3.1
+      ],
+      "Déchets camions privés/communs": [
+        8.2,
+        18.6,
+        0.4
+      ],
+      "Déchets collecte communale": [
+        32.7,
+        76.2,
+        0.3
+      ],
+      "Déchets rejet nature": [
+        57.1,
+        4.7,
+        96.1
+      ]
+    },
+    "stock": [
+      {
+        "label": "Logements occupés",
+        "share": 69.57,
+        "estimate": 61207
+      },
+      {
+        "label": "Logements vacants",
+        "share": 17.42,
+        "estimate": 15326
+      },
+      {
+        "label": "Résidences secondaires",
+        "share": 13.01,
+        "estimate": 11446
+      }
+    ],
+    "comfort": [
+      {
+        "Personnes par pièce": [
+          1.8,
+          1.6,
+          2.0
+        ],
+        "Cuisine": [
+          87.7,
+          86.5,
+          88.5
+        ],
+        "WC": [
+          77.7,
+          95.7,
+          66.9
+        ],
+        "Bain moderne": [
+          13.5,
+          32.4,
+          2.1
+        ],
+        "Bain local": [
+          15.4,
+          2.6,
+          23.1
+        ],
+        "Appartement": [
+          1.6,
+          4.2,
+          0.0
+        ],
+        "Autres": [
+          2.3,
+          3.0,
+          1.9
+        ],
+        "Habitat rural": [
+          58.1,
+          4.4,
+          90.5
+        ],
+        "Habitat sommaire / bidonville": [
+          3.0,
+          5.6,
+          1.4
+        ],
+        "Maison marocaine moderne": [
+          29.9,
+          73.7,
+          3.6
+        ],
+        "Maison marocaine traditionnelle": [
+          3.5,
+          5.5,
+          2.4
+        ],
+        "Villa": [
+          1.5,
+          3.6,
+          0.3
+        ],
+        "Une ou deux pièces": [
+          35.8,
+          38.3,
+          34.2
+        ]
+      },
+      {
+        "Personnes par pièce": [
+          1.6,
+          1.3,
+          1.7
+        ],
+        "Cuisine": [
+          95.0,
+          95.0,
+          95.0
+        ],
+        "WC": [
+          94.5,
+          99.1,
+          91.4
+        ],
+        "Bain moderne": [
+          23.0,
+          48.7,
+          5.5
+        ],
+        "Bain local": [
+          21.9,
+          3.8,
+          34.3
+        ],
+        "Appartement": [
+          3.8,
+          9.0,
+          0.2
+        ],
+        "Autres": [
+          0.5,
+          0.6,
+          0.5
+        ],
+        "Habitat rural": [
+          53.8,
+          3.3,
+          88.4
+        ],
+        "Habitat sommaire / bidonville": [
+          1.6,
+          2.6,
+          1.0
+        ],
+        "Maison marocaine moderne": [
+          34.7,
+          73.5,
+          8.2
+        ],
+        "Maison marocaine traditionnelle": [
+          2.7,
+          4.7,
+          1.3
+        ],
+        "Villa": [
+          2.9,
+          6.4,
+          0.5
+        ],
+        "Une ou deux pièces": [
+          31.8,
+          32.8,
+          31.3
+        ]
+      }
+    ]
+  }
 }
